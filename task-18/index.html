@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./assets/style/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/style/style.css">
+</head>
+
+<body>
+    <div class="page container pt-3 mt-3">
+        <div class="content d-flex flex-column gap-3">
+            <form action="" class="d-flex justify-content-between p-1">
+                <input type="text" name="taskname" class="taskname border-0" placeholder="Enter new task here">
+                <button class="create-task px-3 py-2 border-0">create</button>
+            </form>
+            <!-- <div class="tabs d-flex  justify-content-center ">
+                <button class="border-0 active " onclick="filterTasks('all')">All</button>
+                <button class="border-0" onclick="filterTasks('todo')">To Do</button>
+                <button class="border-0" onclick="filterTasks('completed')">Completed</button>
+            </div> -->
+
+            <ul class="list-unstyled d-flex  justify-content-center ">
+                <li><a class="tab all-link text-decoration-none active"onclick="displaytasks(tasks)" href="#">all</a></li>
+                <li><a class="tab to-dolink text-decoration-none" onclick="displayFilteredTasks(false)"  href="#">to do</a></li>
+                <li><a class="tab completed-link text-decoration-none"onclick="displayFilteredTasks(true)"  href="#">completed</a></li>
+            </ul>
+        </div>
+        <div class="tasks-container d-flex flex-column gap-3 justify-content-between mb-3 ">
+
+    
+        </div>
+    </div>
+    <script src="./assets/scripts/script.js"></script>
+    <script src="./assets/scripts/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+
+</html>
